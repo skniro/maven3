@@ -3,8 +3,8 @@
   <groupId>com.skniro</groupId>
   <artifactId>SkniroFurniture</artifactId>
   <versioning>
-    <latest>1.7.0.alpha.5-26.3-NeoForge</latest>
-    <release>1.7.0.alpha.5-26.3-NeoForge</release>
+    <latest>1.7.0-26.3-NeoForge</latest>
+    <release>1.7.0-26.3-NeoForge</release>
     <versions>
       <version>1.0.0.25w17a-1.21.4-Fabric</version>
       <version>1.0.0.25w18a-1.21.4-Fabric</version>
@@ -391,7 +391,10 @@
       <version>1.7.0.alpha.5-26.3-Fabric</version>
       <version>1.7.0.alpha.5-26.3-Forge</version>
       <version>1.7.0.alpha.5-26.3-NeoForge</version>
+      <version>1.7.0-26.3-Fabric</version>
+      <version>1.7.0-26.3-Forge</version>
+      <version>1.7.0-26.3-NeoForge</version>
     </versions>
-    <lastUpdated>20261205104912</lastUpdated>
+    <lastUpdated>20261205110336</lastUpdated>
   </versioning>
 </metadata>

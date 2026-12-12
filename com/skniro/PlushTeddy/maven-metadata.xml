@@ -3,8 +3,8 @@
   <groupId>com.skniro</groupId>
   <artifactId>PlushTeddy</artifactId>
   <versioning>
-    <latest>1.0.0-26.3-NeoForge</latest>
-    <release>1.0.0-26.3-NeoForge</release>
+    <latest>1.0.0-26.4-NeoForge</latest>
+    <release>1.0.0-26.4-NeoForge</release>
     <versions>
       <version>1.0.0-1.21.11-Forge</version>
       <version>1.0.0-1.21.11-NeoForge</version>
@@ -20,7 +20,10 @@
       <version>1.0.0-26.3-Fabric</version>
       <version>1.0.0-26.3-NeoForge</version>
       <version>1.0.0-26.3-Forge</version>
+      <version>1.0.0-26.4-Fabric</version>
+      <version>1.0.0-26.4-NeoForge</version>
+      <version>1.0.0-26.4-Forge</version>
     </versions>
-    <lastUpdated>20260920101434</lastUpdated>
+    <lastUpdated>20261211123147</lastUpdated>
   </versioning>
 </metadata>

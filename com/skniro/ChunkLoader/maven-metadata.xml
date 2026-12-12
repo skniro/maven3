@@ -3,13 +3,18 @@
   <groupId>com.skniro</groupId>
   <artifactId>ChunkLoader</artifactId>
   <versioning>
-    <latest>1.0.0-26.3-NeoForge</latest>
-    <release>1.0.0-26.3-NeoForge</release>
+    <latest>1.0.1-26.4-NeoForge</latest>
+    <release>1.0.1-26.4-NeoForge</release>
     <versions>
       <version>1.0.0-26.3-Fabric</version>
       <version>1.0.0-26.3-Forge</version>
       <version>1.0.0-26.3-NeoForge</version>
+      <version>1.0.0-26.4-Fabric</version>
+      <version>1.0.0-26.4-NeoForge</version>
+      <version>1.0.1-26.4-Fabric</version>
+      <version>1.0.1-26.4-Forge</version>
+      <version>1.0.1-26.4-NeoForge</version>
     </versions>
-    <lastUpdated>20261108070903</lastUpdated>
+    <lastUpdated>20261212074255</lastUpdated>
   </versioning>
 </metadata>

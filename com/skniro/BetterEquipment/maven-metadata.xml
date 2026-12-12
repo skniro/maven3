@@ -3,8 +3,8 @@
   <groupId>com.skniro</groupId>
   <artifactId>BetterEquipment</artifactId>
   <versioning>
-    <latest>1.1.1-26.3-Fabric</latest>
-    <release>1.1.1-26.3-Fabric</release>
+    <latest>1.1.1-26.4-Fabric</latest>
+    <release>1.1.1-26.4-Fabric</release>
     <versions>
       <version>1.0.0-1.16-1.20.1</version>
       <version>1.0.0-1.20.1</version>
@@ -35,7 +35,10 @@
       <version>1.1.1-26.3-NeoForge</version>
       <version>1.1.1-26.3-Fabric</version>
       <version>1.1.1-26.3-Forge</version>
+      <version>1.1.1-26.4-NeoForge</version>
+      <version>1.1.1-26.4-Fabric</version>
+      <version>1.1.1-26.4-Forge</version>
     </versions>
-    <lastUpdated>20260920085437</lastUpdated>
+    <lastUpdated>20261211073915</lastUpdated>
   </versioning>
 </metadata>

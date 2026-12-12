@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "AntientityGrief",
+    "module": "AntientityGrief-fabric-1.21.11",
+    "version": "1.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "AntientityGrief-fabric-1.21.11-1.0.8.jar",
+          "url": "AntientityGrief-fabric-1.21.11-1.0.8.jar",
+          "size": 114996,
+          "sha512": "382500ec00671f6717d4a86c5c694185b3939e15dccdda62eea2a451f8876248767e3a3d85694c076d2c7ab4b374bfc43a52838b79ed22135400a8ee58e00fe0",
+          "sha256": "e1dcb0cd9c3390204159804522c9b35f8266ffee2f5547d559b8aa01ccbb1196",
+          "sha1": "8ff19e6eedb6d9a507739cb5f6adcba83269fe84",
+          "md5": "3f336581efc4005025b24540b68fdf58"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.141.7+1.21.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "AntientityGrief-fabric-1.21.11-1.0.8.jar",
+          "url": "AntientityGrief-fabric-1.21.11-1.0.8.jar",
+          "size": 114996,
+          "sha512": "382500ec00671f6717d4a86c5c694185b3939e15dccdda62eea2a451f8876248767e3a3d85694c076d2c7ab4b374bfc43a52838b79ed22135400a8ee58e00fe0",
+          "sha256": "e1dcb0cd9c3390204159804522c9b35f8266ffee2f5547d559b8aa01ccbb1196",
+          "sha1": "8ff19e6eedb6d9a507739cb5f6adcba83269fe84",
+          "md5": "3f336581efc4005025b24540b68fdf58"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "AntientityGrief-fabric-1.21.11-1.0.8-sources.jar",
+          "url": "AntientityGrief-fabric-1.21.11-1.0.8-sources.jar",
+          "size": 83777,
+          "sha512": "f28e5277b5ad8e3ee1ed7026d917bb4fdb33ec139b9e85516e725bdf4e8854955cba00aeee8d4f278573b6ef36cb6ad5fc1ce6b1e66c488798a079fe633f1868",
+          "sha256": "9373bf10ef2a9117c6fee4d98872153bc623b76b9b875f292808e9797fd37cf0",
+          "sha1": "e12e39e25468fc2e01a0232205faf1daa22efdc8",
+          "md5": "6134b3a57a7854c6f297ee80b6ac3c25"
+        }
+      ]
+    }
+  ]
+}

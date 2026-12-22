@@ -3,8 +3,8 @@
   <groupId>com.skniro</groupId>
   <artifactId>BetterSnowball</artifactId>
   <versioning>
-    <latest>1.2.3-26.4-NeoForge</latest>
-    <release>1.2.3-26.4-NeoForge</release>
+    <latest>1.2.3-26.4.1-NeoForge</latest>
+    <release>1.2.3-26.4.1-NeoForge</release>
     <versions>
       <version>1.20.1-1.0.0-Fabric</version>
       <version>1.20.1-1.0.0-Forge</version>
@@ -90,7 +90,10 @@
       <version>1.2.3-26.4-Fabric</version>
       <version>1.2.3-26.4-NeoForge</version>
       <version>1.2.3-26.4-Forge</version>
+      <version>1.2.3-26.4.1-Fabric</version>
+      <version>1.2.3-26.4.1-Forge</version>
+      <version>1.2.3-26.4.1-NeoForge</version>
     </versions>
-    <lastUpdated>20261211124206</lastUpdated>
+    <lastUpdated>20261222130439</lastUpdated>
   </versioning>
 </metadata>
